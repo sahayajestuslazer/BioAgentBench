@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-google-genai
+langchain-groq
+pandas
+numpy
+scipy
+openpyxl
+matplotlib
+python-dotenv

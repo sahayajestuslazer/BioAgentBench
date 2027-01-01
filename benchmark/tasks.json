@@ -1,0 +1,131 @@
+[
+    {
+        "task_id": "T01",
+        "category": "retrieval",
+        "difficulty": "easy",
+        "question": "What is the viral load on day 5 in the fig2a_infection dataset? Report the original logarithmic value.",
+        "ground_truth": 6.28438228438228,
+        "unit": "log10 GE/mL",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_measurement"
+        ]
+    },
+    {
+        "task_id": "T02",
+        "category": "retrieval",
+        "difficulty": "easy",
+        "question": "What is the antibody concentration on day 165 in the fig2b_healthy dataset? Report the original logarithmic value.",
+        "ground_truth": 3.443020559783122,
+        "unit": "log10 U/mL",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_measurement"
+        ]
+    },
+    {
+        "task_id": "T03",
+        "category": "computation",
+        "difficulty": "medium",
+        "question": "Convert the antibody concentration on day 28 in the fig3_bayart dataset into linear U/mL.",
+        "ground_truth": 18784.515586741287,
+        "unit": "U/mL",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_measurement",
+            "convert_log_concentration"
+        ]
+    },
+    {
+        "task_id": "T04",
+        "category": "computation",
+        "difficulty": "medium",
+        "question": "Calculate the percentage decrease in linear antibody concentration from day 28 to day 180 in fig3_bayart.",
+        "ground_truth": 89.62471584181986,
+        "unit": "%",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_measurement",
+            "calculate_percentage_decrease"
+        ]
+    },
+    {
+        "task_id": "T05",
+        "category": "statistics",
+        "difficulty": "medium",
+        "question": "Calculate the arithmetic mean of the recorded log10 viral load measurements in fig2a_infection.",
+        "ground_truth": 5.01631701631701,
+        "unit": "log10 GE/mL",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_time_series",
+            "calculate_mean"
+        ]
+    },
+    {
+        "task_id": "T06",
+        "category": "statistics",
+        "difficulty": "medium",
+        "question": "On which observed day does fig3_kontopoulou have its highest antibody concentration?",
+        "ground_truth": 300.0,
+        "unit": "day",
+        "relative_tolerance": 0,
+        "expected_tools": [
+            "get_time_series",
+            "find_peak"
+        ]
+    },
+    {
+        "task_id": "T07",
+        "category": "comparison",
+        "difficulty": "medium",
+        "question": "On day 15 in fig2a_infection, calculate the ratio of linear naive CD4+ to naive CD8+ T-cell concentrations.",
+        "ground_truth": 2.2772526795846937,
+        "unit": "ratio",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_measurement",
+            "calculate_concentration_ratio"
+        ]
+    },
+    {
+        "task_id": "T08",
+        "category": "comparison",
+        "difficulty": "hard",
+        "question": "On day 49, calculate the ratio of linear antibody concentration in fig2d_immunotherapy to that in fig2c_chemotherapy.",
+        "ground_truth": 4.867531932983595,
+        "unit": "ratio",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_measurement",
+            "calculate_concentration_ratio"
+        ]
+    },
+    {
+        "task_id": "T09",
+        "category": "modeling",
+        "difficulty": "hard",
+        "question": "Fit an exponential antibody decay model to fig3_bayart from day 28 through day 180 inclusive. Use ordinary least squares on the recorded log10 concentrations against time in days. Estimate the positive decay rate constant k.",
+        "ground_truth": 0.01546565096850323,
+        "unit": "1/day",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_time_series",
+            "fit_exponential_decay"
+        ]
+    },
+    {
+        "task_id": "T10",
+        "category": "modeling",
+        "difficulty": "hard",
+        "question": "Estimate the antibody half-life using an exponential decay model fitted to fig3_bayart from day 28 through day 180 inclusive. Use ordinary least squares on the recorded log10 concentrations against time in days.",
+        "ground_truth": 44.81849370398847,
+        "unit": "days",
+        "relative_tolerance": 0.01,
+        "expected_tools": [
+            "get_time_series",
+            "fit_exponential_decay",
+            "calculate_half_life"
+        ]
+    }
+]

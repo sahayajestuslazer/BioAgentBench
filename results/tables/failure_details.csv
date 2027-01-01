@@ -1,0 +1,22 @@
+run_id,provider,task_id,category,difficulty,repetition,outcome,ground_truth,predicted_answer,expected_unit,predicted_unit,latency_seconds,tool_call_count,tool_error_count,duplicate_tool_calls
+groq_T09_R2,groq,T09,modeling,hard,2,recursion_limit,0.01546565096850323,,1/day,,112.18778789999851,,,
+google_T10_R2,google,T10,modeling,hard,2,incomplete_answer,44.81849370398847,,days,,3.5376396999999997,3.0,0.0,0.0
+google_T10_R3,google,T10,modeling,hard,3,incomplete_answer,44.81849370398847,,days,,2.6596835999989707,3.0,0.0,0.0
+groq_T09_R3,groq,T09,modeling,hard,3,recursion_limit,0.01546565096850323,,1/day,,107.1600682999997,,,
+groq_T03_R3,groq,T03,computation,medium,3,api_rate_limit,18784.515586741287,,U/mL,,1.5478554000001168,,,
+groq_T04_R3,groq,T04,computation,medium,3,api_rate_limit,89.62471584181986,,%,,2.3541875000009895,,,
+groq_T02_R1,groq,T02,retrieval,easy,1,api_rate_limit,3.443020559783122,,log10 U/mL,,1.2771737999973993,,,
+groq_T01_R1,groq,T01,retrieval,easy,1,api_rate_limit,6.28438228438228,,log10 GE/mL,,2.204617399998824,,,
+groq_T07_R3,groq,T07,comparison,medium,3,api_rate_limit,2.2772526795846937,,ratio,,0.9446751999967091,,,
+groq_T08_R2,groq,T08,comparison,hard,2,api_rate_limit,4.867531932983595,,ratio,,1.1899588000014774,,,
+groq_T05_R3,groq,T05,statistics,medium,3,api_rate_limit,5.01631701631701,,log10 GE/mL,,1.4844575999995868,,,
+groq_T04_R2,groq,T04,computation,medium,2,api_rate_limit,89.62471584181986,,%,,1.3120065000002796,,,
+groq_T10_R3,groq,T10,modeling,hard,3,api_rate_limit,44.81849370398847,,days,,1.7065162999970198,,,
+groq_T06_R1,groq,T06,statistics,medium,1,api_rate_limit,300.0,,day,,0.9971454999977141,,,
+groq_T10_R1,groq,T10,modeling,hard,1,api_rate_limit,44.81849370398847,,days,,0.46386010000060196,,,
+groq_T08_R1,groq,T08,comparison,hard,1,api_rate_limit,4.867531932983595,,ratio,,2.0736604999983683,,,
+groq_T01_R3,groq,T01,retrieval,easy,3,api_rate_limit,6.28438228438228,,log10 GE/mL,,2.517661699999735,,,
+groq_T08_R3,groq,T08,comparison,hard,3,api_rate_limit,4.867531932983595,,ratio,,3.013479900000675,,,
+groq_T05_R2,groq,T05,statistics,medium,2,api_rate_limit,5.01631701631701,,log10 GE/mL,,2.5184663,,,
+groq_T09_R1,groq,T09,modeling,hard,1,api_rate_limit,0.01546565096850323,,1/day,,1.1525987000022724,,,
+groq_T02_R3,groq,T02,retrieval,easy,3,api_rate_limit,3.443020559783122,,log10 U/mL,,1.8794768000007025,,,

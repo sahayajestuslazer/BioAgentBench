@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+~$*.xlsx
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Biomedical source data
+data/raw/*.xlsx
+data/processed/*.csv
+
+# Local archives
+*.zip
+
+# Raw experimental responses pending publication review
+results/benchmark_results.json
+results/pilot_results*.json
+results/pilot_results*_evaluated.csv

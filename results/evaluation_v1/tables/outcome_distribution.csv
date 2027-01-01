@@ -1,0 +1,4 @@
+provider,correct,api_rate_limit,incomplete_answer,incorrect_number,incorrect_unit,recursion_limit,execution_error
+openai,30,0,0,0,0,0,0
+google,27,0,2,0,1,0,0
+groq,9,17,0,0,2,2,0
